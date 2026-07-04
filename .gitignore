@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+
+.env
+
+uploads/
+chroma_db/
+
+documind.db
+
+.vscode/

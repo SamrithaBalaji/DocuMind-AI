@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+email-validator
+python-multipart
+passlib
+bcrypt
+python-jose
+PyPDF2
+sentence-transformers
+chromadb
+ollama
